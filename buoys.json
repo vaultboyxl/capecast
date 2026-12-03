@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:36Z",
+ "updated": "2026-12-03T03:47Z",
  "stations": {
   "41001": null,
   "41002": null,
@@ -7,11 +7,11 @@
    "name": "Diamond Shoals",
    "wvht_ft": 3,
    "dpd_s": 8,
-   "mwd_deg": 79,
+   "mwd_deg": 103,
    "wspd_kt": null,
    "wdir_deg": null,
    "wtmp_f": 71,
-   "obs_time": "2026-12-03T02:50Z",
+   "obs_time": "2026-12-03T03:20Z",
    "model_wvht_ft": 3
   },
   "44100": {
