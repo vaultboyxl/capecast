@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-22T15:13Z",
+ "updated": "2026-12-22T20:57Z",
  "stations": {
   "41001": null,
   "41002": null,
   "41025": {
    "name": "Diamond Shoals",
-   "wvht_ft": 2.3,
+   "wvht_ft": 3,
    "dpd_s": 11,
-   "mwd_deg": 85,
-   "wspd_kt": 12,
-   "wdir_deg": 20,
-   "wtmp_f": 71,
-   "obs_time": "2026-12-22T14:20Z",
-   "model_wvht_ft": 3.9
+   "mwd_deg": 78,
+   "wspd_kt": 14,
+   "wdir_deg": 130,
+   "wtmp_f": 77,
+   "obs_time": "2026-12-22T20:10Z",
+   "model_wvht_ft": 4.2
   },
   "44100": {
    "name": "Duck (waverider)",
-   "wvht_ft": 2.3,
+   "wvht_ft": 2.6,
    "dpd_s": 11,
-   "mwd_deg": 86,
+   "mwd_deg": 91,
    "wspd_kt": null,
    "wdir_deg": null,
    "wtmp_f": 56,
-   "obs_time": "2026-12-22T14:30Z",
+   "obs_time": "2026-12-22T20:30Z",
    "model_wvht_ft": 2.6
   }
  }
